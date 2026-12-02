@@ -13,8 +13,8 @@
   <a href="https://www.linkedin.com/in/architech-india/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" />
   </a>
-  <a href="https://architech97.github.io/architech-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge" alt="Explore the ArchiTECH portfolio" />
+  <a href="https://architechdesign.in/">
+    <img src="https://img.shields.io/badge/Website-0B1220?style=for-the-badge" alt="Visit architechdesign.in" />
   </a>
   <a href="https://github.com/architech97?tab=repositories">
     <img src="https://img.shields.io/badge/Explore_my_work-087EA4?style=for-the-badge" alt="Browse my public repositories" />
@@ -51,7 +51,7 @@ Revit is my main development platform. My broader AEC work also spans **AutoCAD,
 | :--- | :--- |
 | **[ArchiTECH Agent](https://github.com/architech97/ArchiTECH-Agent)** | Python tooling for local AI responses and knowledge retrieval with Ollama and Qdrant, plus health checks and an optional knowledge-ingestion workflow. |
 | **[ArchiTECH Command Center](https://github.com/architech97/architech-command-center)** | A public snapshot of the ArchiTECH operations dashboard. The connected services run in the local environment. |
-| **[ArchiTECH Portfolio](https://architech97.github.io/architech-portfolio/)** | An interactive portfolio presenting architecture, BIM automation, and AI-assisted workflows through an architectural drawing-set visual language. [View source](https://github.com/architech97/architech-portfolio). |
+| **[ArchiTECH Design](https://architechdesign.in/)** | The ArchiTECH website: the Design division's residence case study and the Automation catalogue of Revit add-ins, connectors and browser demos. [View source](https://github.com/architech97/architech-design). |
 
 ## Tools & technologies
 
@@ -80,6 +80,6 @@ Revit is my main development platform. My broader AEC work also spans **AutoCAD,
 
 ### Let's connect
 
-Interested in **BIM automation, Revit development, local AI, or AEC technology**? Find me on [LinkedIn](https://www.linkedin.com/in/architech-india/) or explore my [portfolio](https://architech97.github.io/architech-portfolio/).
+Interested in **BIM automation, Revit development, local AI, or AEC technology**? Find me on [LinkedIn](https://www.linkedin.com/in/architech-india/) or explore [architechdesign.in](https://architechdesign.in/).
 
 <p align="center"><sub><strong>ArchiTECH</strong> · Connecting design intent with digital delivery.</sub></p>
