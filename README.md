@@ -83,3 +83,7 @@ Revit is my main development platform. My broader AEC work also spans **AutoCAD,
 Interested in **BIM automation, Revit development, local AI, or AEC technology**? Find me on [LinkedIn](https://www.linkedin.com/in/architech-india/) or explore [architechdesign.in](https://architechdesign.in/).
 
 <p align="center"><sub><strong>ArchiTECH</strong> · Connecting design intent with digital delivery.</sub></p>
+
+<!-- architech-readme-brand -->
+<p align="center"><a href="https://architechdesign.in/"><img src=".github/architech-brand/architech-mark.jpg" alt="ArchiTECH Design" width="104"></a><br><a href="https://architechdesign.in/">architechdesign.in</a></p>
+<!-- /architech-readme-brand -->
