@@ -27,6 +27,23 @@
 
 <p align="center"><em>Animated isometric BIM blueprint above · Motion effects depend on GitHub SVG rendering and reduced-motion settings.</em></p>
 
+<!-- architech-docs-motion:v1 -->
+<p align="center"><img src=".github/architech-brand/readme-motion.svg" width="840" alt="ArchiTECH Design. Architecture, BIM, automation and visualization. Design, Build, Share."></p>
+
+Architecture, BIM, automation and visualization.
+
+<details>
+<summary><b>Explore this project</b></summary>
+
+**Design → Build → Share**
+
+- [What I work on](#what-i-work-on)
+- [Featured work](#featured-work)
+- [Current focus](#current-focus)
+
+</details>
+<!-- /architech-docs-motion:v1 -->
+
 ## About me
 
 I'm the founder and developer of **ArchiTECH**, where I connect architectural practice with BIM automation and applied AI. I build Revit tools, improve documentation and coordination workflows, and develop assistants that can work with building information in a controlled, traceable way.
